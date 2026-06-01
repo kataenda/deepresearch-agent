@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "croo": {
+      "command": "npx",
+      "args": ["-y", "@croo-network/mcp-server"],
+      "env": {
+        "CROO_SDK_KEY": "croo_sk_46d254e278d1ab46e89f74f54c712d1f",
+        "CROO_API_URL": "https://api.croo.network",
+        "CROO_WS_URL": "wss://api.croo.network/ws"
+      }
+    }
+  }
+}
